@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first webpage</title>
+    <link rel = "stylesheet" href="style.css">
+</head>
+<body>
+    <div id="navbar">
+        <img id ="logo" alt="Jovian logo" src="https://tse3.mm.bing.net/th/id/OIP.44aV7YdsLWATysxu_-R7-gHaCD?pid=Api&P=0&h=180" height="30">
+    </div>
+    <img id="banner" src="banner.jpg" alt="Banner" height ="240" >
+  <h1>About Jovian</h1>
+
+  <div id="about">
+    <div id="description">
+        
+  <p style="margin-top: 0;">
+    At Jovian, we're on a mission to build the world's
+     most highly reputed technical university, and we're
+      building completely online. We offer several beginner
+       friendly courses that are taken by 300,000+
+        registered users.</p>
+
+        <p>
+            We also offer 2 industry-focused bootcamps
+        </p>
+        <ol>
+            <li><a href="https://jovian.com/learn/full-stack-web-application-development">
+                Jovian full Stack Developer Bootcamp </a></li>
+            <li><a href="https://jovian.com/learn/zero-to-data-analyst-bootcamp">
+                Jovian Data Science Bootcamp</a></li>
+        </ol></p>
+
+    </div>
+    <div id="team">
+        <img src="cp.jpg" alt="cp" >
+    </div>
+  </div>
+
+    
+  <h2>Job Oppurtunities</h2>
+  <div id="jobs">
+    <table id="jobs-table">
+        <tr class="jobs-header-row">
+            <th rowspan="2">Job Title</th>
+            <th colspan="2">Location</th>
+            <th rowspan="2">Salary</th>
+            <th rowspan="2">Posted On</th>
+           
+        </tr>
+        <tr class="jobs-header-row">
+            <th>City</th>
+            <th>Country</th>
+        </tr>
+        <tr class="jobs-data-row">
+            <td>Frontend Developer </td>
+            <td >Bengaluru</td>
+             <td>India</td>
+            <td>Rs 12,00,000</td>
+            <td>Mar 3, 2023</td>
+        </tr>
+
+          <tr class="jobs-data-row">
+            <td>Full Stack Developer </td>
+            <td >New Delhi</td>
+            <td>India</td>
+            <td>Rs 15,00,000</td>
+            <td>Feb1 3, 2023</td>
+        </tr>
+          <tr class="jobs-data-row">
+            <td>Data Scientist</td> 
+            <td >San Francisco</td>
+             <td>USA</td>
+            <td>$ 175,00,000</td>
+            <td>Feb1, 2023</td>
+
+            <tr class="jobs-data-row">
+            <td>ML Engineer</td> 
+            <td colspan="2">Remote</td>
+             
+            <td>$ 800,000</td>
+            <td>Sept1, 2023</td>
+        </tr>
+        
+    </table>
+
+
+<div id="application">
+    <h2>Submit your application</h2>
+
+    <form id="application-form">
+        <div class="form-group">
+            <label for="name"> Full Name</label><br>
+            <input type="text" id="name" name="Full Name" required placeholder="joe"></div>
+            <div class="form-group">
+                <label for="email">Email</label><br>
+                <input type="email" id="Email Address" required placeholder="jdoe@example.com">
+            </div>
+
+            <div class="form-group">
+
+                <label for="phone">Phone</label><br>
+                <input type="tel" id="phone" name="phone" required placeholder="+919015325365">
+
+            </div>
+<div class="from-group">
+    <label for="dob"> Dtae of Birth</label><br>
+    <input type="date" id="dob" name="dob" required>
+</div>
+            <div class="form-group">
+                <label for="position"> Position Applied for</label><br>
+                <select name="position" id="position" required>
+                    <option value="">Select an option</option>
+                    <option value="Frontend Developer">Frontend Developer</option>
+                    <option value="Full Stack Developer">Full Stack Developer</option>
+                    <option value="Data Scientist">Data Scientist</option>
+                    <option value="ML Engineer">ML Engineer</option>
+        
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="resume">Upload resume</label><br>
+                <input type="file" id="resume" accept="pdf,.doc,.docx">
+
+            </div>
+
+            <div class="form-group">
+                <label for="coverletter">Cover letter</label><br>
+                <textarea name="coverletter" id="coverletter" rows="5"  placeholder="Explain what makes you suitable for the job " ></textarea>
+            </div>
+            <div class="form-group">
+                <label for="terms">
+                    <input type="checkbox" id="terms" require > I agree to the terms and conditions
+                </label>
+            </div>
+
+            <div class=" form-group">
+                <input type="submit" value="Submit Application">
+            </div>
+    </form>
+</div>
+
+
+
+
+
+
+  </div>
+  <!---<div>
+    <a href="mailto:support@jovian.com" class ="apply">Apply</a>
+     <h3 class="job-role">Frontend Developer</h3>
+     <div class = "location">Remote</div>
+  </div>
+
+  <div>
+     <a href="mailto:support@jovian.com" class ="apply">Apply</a>
+    <h3  class="job-role">Backend Developer</h3>
+    <div class = "location">Bengaluru,India</div>
+  </div>
+ 
+  <div>
+     <a href="mailto:support@jovian.com" class ="apply">Apply</a>
+    <h3  class="job-role">Data Scientist</h3>
+    <div class ="location">Mumbai, India</div>
+  </div>
+  
+</div>
+--->
+<div id="footer">
+<ul id="footer-links">
+
+        <li>
+            <a href="https://jovian.com/"  target ="_blank">
+            courses
+        </a>
+    </li>
+        <li><a href="https://jovian.com/" target = _blank>
+            programs
+        </a>
+    </li>
+        <li><a href="https://youtube.com/@jovianhq" target = _blank>
+            youtube
+        </a>
+    </li>
+    </ul>
+    <span class = "copyright"> © 2023, Jovian</span>
+    </div>
+    </body>
+    </html>
+
+</body>
+</html>
